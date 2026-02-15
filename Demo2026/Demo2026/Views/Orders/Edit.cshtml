@@ -1,0 +1,62 @@
+﻿@model Demo2026.Models.Order
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>Order</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="OrderId" />
+            <div class="form-group">
+                <label asp-for="OrderDate" class="control-label">Дата заказа</label>
+                <input asp-for="OrderDate" class="form-control" type="date"/>
+                <span asp-validation-for="OrderDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DeliveryDate" class="control-label">Дата доставки</label>
+                <input asp-for="DeliveryDate" class="form-control" type="date"/>
+                <span asp-validation-for="DeliveryDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="PickUpPointId" class="control-label">Пункт выдачи</label>
+                <select asp-for="PickUpPointId" class="form-control" asp-items="ViewBag.PickUpPointId"></select>
+                <span asp-validation-for="PickUpPointId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="UserId" class="control-label">Покупатель</label>
+                <select asp-for="UserId" class="form-control" asp-items="ViewBag.UserId"></select>
+                <span asp-validation-for="UserId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Code" class="control-label">Код получения</label>
+                <input asp-for="Code" class="form-control" />
+                <span asp-validation-for="Code" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Status" class="control-label">Статус заказа</label>
+                <input asp-for="Status" class="form-control" />
+                <span asp-validation-for="Status" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Сохранить изменения" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+    <form asp-action="Delete" method="post" asp-route-id="@Model.OrderId" onsubmit="return confirm('Вы уверены, что хотите удалить этот заказ?');">
+        <button type="submit" class="btn btn-danger">Удалить</button>
+    </form>
+</div>
+
+<div>
+    <a asp-action="Index">Обратно к заказам</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

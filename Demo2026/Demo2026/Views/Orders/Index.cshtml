@@ -1,0 +1,80 @@
+﻿@model IEnumerable<Demo2026.Models.Order>
+
+@{
+    ViewData["Title"] = "Список заказов";
+}
+
+<h1>Список заказов</h1>
+
+@if (@TempData["roleId"].ToString() == "1")
+{
+    <p>
+        <a asp-action="Create">Добавить заказ</a>
+    </p>
+}
+<table class="table">
+    <thead>
+        <tr>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model) {
+            @if (@TempData["roleId"].ToString() == "1")
+            {
+                <tr onclick="location.href='@Url.Action("Edit", "Orders", new { id = item.OrderId })'" style="cursor: pointer; border: 1px solid #000000; padding: 10px;">
+                    <td>
+                        <div style=" border: 1px solid #000000; padding: 10px;">
+                            <div style="font-weight: bold;">
+                                @Html.DisplayFor(modelItem => item.OrderId)
+                            </div>
+                            <div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.Status)
+                                </div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.PickUpPoint.PickUpPointName)
+                                </div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.OrderDate)
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                    <td>
+                        <div style=" border: 3px solid #000000; padding: 10px; box-sizing: content-box; height: 94px; width: 100px;">
+                            @Html.DisplayFor(modelItem => item.DeliveryDate)
+                        </div>
+                    </td>
+                </tr>
+            }
+            else
+            {
+                <tr style=" border: 1px solid #000000; padding: 10px;">
+                    <td>
+                        <div style=" border: 1px solid #000000; padding: 10px;">
+                            <div style="font-weight: bold;">
+                                @Html.DisplayFor(modelItem => item.OrderId)
+                            </div>
+                            <div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.Status)
+                                </div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.PickUpPoint.PickUpPointName)
+                                </div>
+                                <div>
+                                    @Html.DisplayFor(modelItem => item.OrderDate)
+                                </div>
+							</div>
+						</div>
+                    </td>
+                    <td>
+                        <div style=" border: 3px solid #000000; padding: 10px; box-sizing: content-box; height: 94px; width: 100px;">
+							@Html.DisplayFor(modelItem => item.DeliveryDate)
+                        </div>  
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

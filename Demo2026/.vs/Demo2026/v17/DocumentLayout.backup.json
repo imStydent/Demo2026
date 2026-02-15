@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\productviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\orderhasproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\orderhasproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|c:\\users\\\u0430\u0440\u0442\u0451\u043C\\source\\repos\\demo2026\\demo2026\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8EF26F9-0F39-4C39-B4AD-08563AD3E15B}|Demo2026\\Demo2026.csproj|solutionrelative:demo2026\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\Order.cs",
+              "RelativeToolTip": "Demo2026\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:32:09.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Demo2026\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Demo2026\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-14T23:30:15.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderHasProduct.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\OrderHasProduct.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\OrderHasProduct.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\OrderHasProduct.cs",
+              "RelativeToolTip": "Demo2026\\Models\\OrderHasProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:08:54.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\ProductViewModel.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\ProductViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\ProductViewModel.cs",
+              "RelativeToolTip": "Demo2026\\Models\\ProductViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T08:50:00.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\Product.cs",
+              "RelativeToolTip": "Demo2026\\Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T08:45:30.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Orders\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T21:09:54.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\User.cs",
+              "RelativeToolTip": "Demo2026\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T21:03:09.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAD4AAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T21:02:22.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Create.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Orders\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T20:47:41.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T20:01:07.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEUAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T08:23:10.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAE8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T21:59:16.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Demo2026\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T21:57:17.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAFQAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T21:00:18.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:39:40.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Program.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Program.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Program.cs",
+              "RelativeToolTip": "Demo2026\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:32:51.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Demo2026\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:30:19.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Demo2026\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Demo2026\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-12T20:29:20.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "Demo2026\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:28:30.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Demo2026\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:25:04.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Data\\Context.cs",
+              "RelativeDocumentMoniker": "Demo2026\\Data\\Context.cs",
+              "ToolTip": "C:\\Users\\\u0410\u0440\u0442\u0451\u043C\\source\\repos\\Demo2026\\Demo2026\\Data\\Context.cs",
+              "RelativeToolTip": "Demo2026\\Data\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T20:12:26.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
